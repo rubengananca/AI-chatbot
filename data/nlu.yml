@@ -1,0 +1,113 @@
+# Mostra diferentes formas de intenções de fala
+
+version: "3.1"
+
+nlu:
+
+- intent: ask_help_cut
+  examples: |
+    - I cut myself and need help
+    - I need help with a deep wound on my hand. What should I do?
+    - Can you provide assistance for a minor slash that won't stop bleeding?
+    - I have a deep laceration on my leg. Can you help me?
+    - I cut my hand while cooking and it is bleeding. Any advice?
+    - I accidentally sliced my finger with a knife.
+    - I have a cut
+    - I have a cut in my hand and need help
+
+- intent: symp_resp_infect
+  examples: |
+    - I am coughing a lot
+    - I have nasal congestion
+    - I have high fever
+    - I have difficulty breathing
+    - I have trouble breathing
+    - I can't breathe
+
+- intent: symp_uri_infect
+  examples: |
+    - I have a burning sensation when I urinate
+    - My back hurts
+    - My lower abdomen hurts
+    - My belly hurts
+
+- intent: symp_skin_infect
+  examples: |
+    - I have athlete's foot
+    - I think I have athlete's foot
+    - I have a swelling on my skin
+    - I have candidiasis
+    - My skin is red
+    - My skin is infected
+    - I have pus in a wound
+
+- intent: mosquito_bite
+  examples: |
+    - I have a swelling on my skin
+    - My skin is red
+    - I have a lot of itching [on my leg]
+
+- intent: wasp_sting
+  examples: |
+    - My [leg] hurts a lot
+    - My [skin] burns
+    - I have a swelling on my skin
+    - My skin is red
+    - I have difficulty breathing
+    - My throat is swollen
+    - I feel nauseous 
+
+- intent: greet
+  examples: |
+    - hey
+    - hello
+    - hi
+    - hello there
+    - good morning
+    - good evening
+    - moin
+    - hey there
+    - let's go
+    - hey dude
+    - goodmorning
+    - goodevening
+    - good afternoon
+
+- intent: goodbye
+  examples: |
+    - cu
+    - good by
+    - cee you later
+    - good night
+    - bye
+    - goodbye
+    - have a nice day
+    - see you around
+    - bye bye
+    - see you later
+
+- intent: affirm
+  examples: |
+    - yes
+    - y
+    - indeed
+    - of course
+    - that sounds good
+    - correct
+
+- intent: deny
+  examples: |
+    - no
+    - n
+    - never
+    - I don't think so
+    - don't like that
+    - no way
+    - not really
+
+- intent: bot_challenge
+  examples: |
+    - are you a bot?
+    - are you a human?
+    - am I talking to a bot?
+    - am I talking to a human?

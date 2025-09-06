@@ -1,0 +1,133 @@
+# Mostra o desenrolar de uma conversa
+# Utter é algo que o utilizador tenha dito
+version: "3.1"
+
+stories:
+
+- story: happy path cut
+  steps:
+  - intent: greet
+  - action: utter_greet
+  - intent: ask_help_cut
+  - action: utter_advise_cut
+  - action: utter_did_that_help
+
+
+- story: bad path cut
+  steps:
+  - intent: greet
+  - action: utter_greet
+  - intent: ask_help_cut
+  - action: utter_advise_cut
+  - action: utter_did_that_help
+  - intent: deny
+  - action: utter_hospital
+  - action: utter_did_that_help
+
+
+- story: good check symptoms for resp infection
+  steps:
+  - intent: greet
+  - action: utter_greet
+  - intent: symp_resp_infect
+  - action: action_check_symptoms
+  - action: utter_did_that_help
+
+- story: good check symptoms for skin infection
+  steps:
+  - intent: greet
+  - action: utter_greet
+  - intent: symp_skin_infect
+  - action: action_check_symptoms
+  - action: utter_did_that_help
+
+- story: good check symptoms for uri infection
+  steps:
+  - intent: greet
+  - action: utter_greet
+  - intent: symp_uri_infect
+  - action: action_check_symptoms
+  - action: utter_did_that_help
+
+- story: bad check symptoms for uri infection
+  steps:
+  - intent: greet
+  - action: utter_greet
+  - intent: symp_uri_infect
+  - action: action_check_symptoms
+  - action: utter_did_that_help
+  - intent: deny
+  - action: utter_hospital
+  - action: utter_did_that_help
+
+- story: bad check symptoms for resp infection
+  steps:
+  - intent: greet
+  - action: utter_greet
+  - intent: symp_resp_infect
+  - action: action_check_symptoms
+  - action: utter_did_that_help
+  - intent: deny
+  - action: utter_hospital
+  - action: utter_did_that_help
+
+- story: bad check symptoms for skin infection
+  steps:
+  - intent: greet
+  - action: utter_greet
+  - intent: symp_skin_infect
+  - action: action_check_symptoms
+  - action: utter_did_that_help
+  - intent: deny
+  - action: utter_hospital
+  - action: utter_did_that_help
+
+- story: good check symptoms for mosquito bite 
+  steps:
+  - intent: greet
+  - action: utter_greet
+  - intent: mosquito_bite
+  - action: action_check_bite
+  - action: utter_did_that_help
+
+- story: bad check symptoms for mosquito bite 
+  steps:
+  - intent: greet
+  - action: utter_greet
+  - intent: mosquito_bite
+  - action: action_check_bite
+  - action: utter_did_that_help
+  - intent: deny
+  - action: utter_hospital
+  - action: utter_did_that_help
+
+- story: good check symptoms for wasp sting 
+  steps:
+  - intent: greet
+  - action: utter_greet
+  - intent: wasp_sting
+  - action: action_check_bite
+  - action: utter_did_that_help
+
+- story: bad check symptoms for wasp sting 
+  steps:
+  - intent: greet
+  - action: utter_greet
+  - intent: wasp_sting
+  - action: action_check_bite
+  - action: utter_did_that_help
+  - intent: deny
+  - action: utter_hospital
+  - action: utter_did_that_help
+
+- story: interactive_story_1
+  steps:
+  - intent: greet
+  - action: utter_greet
+  - intent: ask_help_cut
+  - action: utter_advise_cut
+  - action: utter_did_that_help
+  - intent: affirm
+  - action: utter_happy
+  - intent: goodbye
+  - action: utter_goodbye

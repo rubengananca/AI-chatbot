@@ -1,0 +1,81 @@
+# Mostra tudo o que o chatbot conhece - o que o user pode dizer ao assistente e o que ele pode responder de volta
+
+version: "3.1"
+
+intents:
+  - greet
+  - goodbye
+  - affirm
+  - deny
+  - bot_challenge
+  - ask_help_cut 
+  - symp_resp_infect
+  - symp_uri_infect
+  - symp_skin_infect
+  - mosquito_bite
+  - wasp_sting 
+
+
+actions:
+  - utter_greet
+  - utter_did_that_help
+  - utter_happy
+  - utter_goodbye
+  - utter_iamabot
+  - utter_advise_cut
+  - utter_hospital
+  - utter_advise_resp_infec
+  - utter_advise_uri_infec
+  - utter_advise_skin_infec
+  - utter_not_known_sympt
+  - action_check_symptoms
+  - action_check_bite
+  - utter_not_known_bite
+  - utter_advise_mosquito
+  - utter_advise_wasp
+  - utter_important_wasp
+
+responses:
+  utter_greet:
+  - text: Hi! How are you?
+  - text: Hey! How can I help you?
+  - text: Hello! What is wrong?
+  utter_did_that_help:
+  - text: Did that help you?
+  utter_ask_to_redirect:
+  - text: I'm sorry, I am not trained to deal with those kind of emergencies. If your symptoms are severe or worsening, you should probably seek medical attention. Would you like to know what is the closest medical facility?
+  utter_out_of_scope:
+  - text: I'm sorry, I am not trained to respond to that kind of questions.
+  utter_happy:
+  - text: Great, carry on!
+  - text: Great, wish you a good recovery!
+  utter_goodbye:
+  - text: Goodbye!
+  - text: See you next time!
+  - text: Nice talking to you! See you.
+  utter_iamabot:
+  - text: I am a bot, powered by Rasa.
+  utter_advise_cut:
+  - text: Sorry to hear about the cut. Here are some guidelines. Gently press the wound with a clean cloth to stop the bleeding. Clean with mild soap or antiseptic solution and cover with a bandage if it is small. Seek medical help if it is deep or does not stop bleeding.
+  utter_hospital:
+  - text: You should visit the closest hospital near you. In Braga there are private and public hospitals. The public hospital is the "Hospital de Braga" and the private ones include "Trofa Saúde" and "Lusíadas".
+  utter_advise_resp_infec:
+  - text: The symptoms match the ones of a a respiratory infection. To get better you should drink plenty of fluids to prevent dehydration and help fluidise respiratory secretions. You should also inhale steam to help relieve nasal congestion and coughing. If you prefer natural treatments, you can take honey, ginger and lemon tea with honey.
+  utter_advise_uri_infec:
+  - text: According to your symtoms you should have an urinary infection. In order to get better, you should drink plenty of water to dilute the urine and eliminate bacteria, urinate whenever you feel like it and avoid alcoholic drinks. If you need to, you should take painkillers such as paracetamol or ibuprofen to relieve your headache and fever
+  utter_advise_skin_infec:
+  - text: If the wound is superficial you should wash the infected area and continuously apply warm compresses to reduce pain and swelling and remove pus.  To prevent secondary infection and promote healing, you should apply antibiotic ointments and creams and keep the skin moisturised.
+  utter_not_known_sympt:
+  - text: I'm sorry but those symptoms don't match any of the ones I know or I don't have enough information to help you. 
+  utter_not_known_bite:
+  - text: I'm sorry but i can't recognise those symptoms. it doesn't look like either a mosquito bite nor a wasp or bee bite.
+  utter_advise_mosquito:
+  - text: Its symptoms are those of a mosquito bite. To treat them, you should apply cold compresses, avoid scratching the area of the bite and, if necessary, take antihistamines.
+  utter_advise_wasp:
+  - text: Its symptoms are those of a bee or a wasp sting. You should remove the stinger as soon as possible and wash the stung area and apply ice. You should also apply ointments or creams containing hydrocortisone, calamine or baking soda to relieve itching and irritation. 
+  utter_important_wasp:
+  - text: You have severe symptoms of a bee or wasp sting. You should go to hospital immediately if you have company or call 112.
+
+session_config:
+  session_expiration_time: 60
+  carry_over_slots_to_new_session: true

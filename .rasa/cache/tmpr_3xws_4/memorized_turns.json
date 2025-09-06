@@ -1,0 +1,17 @@
+{
+  "lookup": {
+    "eJyLrq6NBQAEOAGx": "action_listen",
+    "eJyLrq7VUaguKEoti09MLsnMz7NSqIYw4vMSc1OtFKCcnMziktQ8oNrS4tQioJrMPCC3xEohvSg1taS2NhYA6dwbhQ==": "utter_greet",
+    "eJyLrq7VUaguKEoti09MLsnMz7NSqIYw4vMSc1OtFKCcnMziktQ8oNrS4tQioJrMPCC3xEohvSg1taSWgBmlJSWpRfEQpbhMiAUAQvc0lw==": "action_listen",
+    "eJyLrq7VUaguKEoti09MLsnMz7NSqIYw4vMSc1OtFKCcnMziktQ8oNrS4tQioJrMPCC3xEohvSg1taSWgBmlJSWpRfEQpeSZQMAVicXZ8RmpOQXxyaVAo2IB3adRRg==": "utter_advise_cut",
+    "eJydjkEKgCAUBa/iATqBV4n4iD1KMhP9uhHvnmR7o90bGIY3lzqJ4gMyKc3mclKUPsipE1K8YE1kuOamiNAc4xqyFFsAuA4aiRmBuvqvMHih4kE7rCedPp5RazYRjz+oLTczNW9D": "utter_did_that_help",
+    "eJytjsEJgDAQBFtJAVaQVkSOwyx6qFGSi59g7wb1HxF/uzA7bJuPxuQtYCfuVVZvTb4DeV5gzVNmiQpf2BQRCiO+VLVmCIAeFUdSRaAb/WaovOA40Yh5oz69PMNul4iL/8HmxJGOrNesJuxOVYKOYg==": "action_listen",
+    "eJytj9EJwzAMRFfxAJ3Aq5QiRHw0ookabDkQjHevSfLv0vRPB+8ep3upN1eWiJV4MHmrd+U4SHmGd2eYJBm0sTkhNka0RfPuGQGrHUc2Q6QD/c3QWcHpRSOmhYb85RgOqyTs/B9sQQLZyLbXrgk7nwboVuvjA/Q0p88=": "utter_hospital",
+    "eJytj9EJwzAMRFfxAJ3Aq5QiRCxqUVcxlhwoJrvXJPktDm3/dPDucbq29eJaLrQATsazeNf2AwSf5N0REquRdLYqlc6w9Gje3QuRrQNHNaMCO/qdYbAC9QGRUoapnhyDYWGljf+DLXAAi2hb7Tfh4NNA8jq3Kc6a2TB9ctzeArDBxw==": "utter_did_that_help",
+    "eJytj2EKwyAMha/iAXYCr1JGCDXMMJeKxsKQ3n1S+9+y9l8efPl4b6rbw9SYaAWclRexpvYDBD9kzRECZyVpbMmUGsPSolrzSkS6DRxFlRJ09D/DoAXmN3gKEeZysgy6lTPt/A02xw7Uo+5v14SDpY7ke66TX3JkxXDFMdjVRc8fR4TdpA==": "action_listen",
+    "eJytj0EKwzAMBL/iB+QF/koJQsSbRjRxgyznYvz3mqR3l7Y3LcwOq1upgyu74iCeTJ7Ru3IdFHmDd++wSjLExuYEbYzEFs27uwJWO45sBqUL/c7QWcHpQQvWnab84RgOhySc/B9sQQLZwnbWfhP2Pp1n0a3W8QVEhaiU": "utter_happy",
+    "eJytj2EKgzAMha/SA+wEvcoYIdi4BrUraSpI8e4W9e+ozP3Lg+99vDzL+jAlCs2AnfInWFOOAwJOZM0ZRk5KobI5kVSGQ41qzVuIdG04sioJHOhvhsYKTAN4GiN0+eIYdDMn2vk/2Bw7UI+61+4JW5/2Pct0bZXHGJfvitcGwELCDw==": "action_listen",
+    "eJytkVEKwyAMhq/iAXYCrzJGSGs6w1oVjYUi3n3S7t3S7i0/fPn4Q56lPlQJkVbAUdg7rcoxgMOFtPqFmZOQa2xOFBvDrkXR6h2JpHYcWYQiHOg1Q6cFpg9YmgOM+WQZNCsn2vk/2AwbEIuyr90T9i6dJo7LuVYWQ9iuKnp/994MG9X6+gJ609y1": "utter_goodbye",
+    "eJytkVEKwyAMhq/iAXYCrzJGyGo6w1oVjYUivfuk7etQur3lhy8ff8i9bDdVQqQFcBD2TqtyDOBwJq3OMHEScpXNiWJl2NUoWr0ikWwNRxahCAd6zdBogekNlqYAQ+4sg2bhRDv/B5thA2JR9rXfhK1Lx5Hj3NfKYgjrVUXr796b50qdnz/h75bHB4JR92s=": "action_listen"
+  }
+}
